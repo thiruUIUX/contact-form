@@ -1,4 +1,4 @@
-# Multi-language Contact Form
+# buying Contact Form
 
 This is a **two-page contact form** designed using **HTML and CSS**, with input fields for **name, email, phone number, and language selection**. The project focuses on creating a **clean, user-friendly layout** with clear labeling and intuitive flow for users.
 
